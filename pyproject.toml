@@ -1,0 +1,15 @@
+[project]
+name = "backend_practice2"
+version = "0.1.0"
+description = "Tiny task manager (training project)"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+backend_practice2 = "backend_practice2.cli:main"
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

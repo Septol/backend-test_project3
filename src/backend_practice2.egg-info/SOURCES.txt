@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+src/backend_practice2/__init__.py
+src/backend_practice2/cli.py
+src/backend_practice2/core.py
+src/backend_practice2.egg-info/PKG-INFO
+src/backend_practice2.egg-info/SOURCES.txt
+src/backend_practice2.egg-info/dependency_links.txt
+src/backend_practice2.egg-info/entry_points.txt
+src/backend_practice2.egg-info/top_level.txt
+tests/test_core.py

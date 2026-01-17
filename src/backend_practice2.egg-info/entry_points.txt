@@ -1,0 +1,2 @@
+[console_scripts]
+backend_practice2 = backend_practice2.cli:main
